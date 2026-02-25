@@ -1,0 +1,10 @@
+../Core/Src/main.c:124:6:FillDummyData	24	static
+../Core/Src/main.c:176:6:PrintOriginalData	24	static
+../Core/Src/main.c:215:5:compress_level	32	static
+../Core/Src/main.c:224:5:decompress_level	32	static
+../Core/Src/main.c:236:6:PrintCompression	40	static
+../Core/Src/main.c:254:5:main	240	static
+../Core/Src/main.c:342:6:SystemClock_Config	96	static
+../Core/Src/main.c:383:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:431:13:MX_GPIO_Init	16	static
+../Core/Src/main.c:447:6:Error_Handler	8	static,ignoring_inline_asm
